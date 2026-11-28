@@ -1,0 +1,1282 @@
+marque,modele,annee,prix,kilometrage,boite_vitesse,region_vente
+Land Rover,Range Rover Sport,2020,32950000.0,52616,Automatique,Dakar
+Hyundai,Tucson,2017,10500000.0,130458,Automatique,Dakar
+Peugeot,5008,2025,17500000.0,23000,Automatique,Dakar
+Hyundai,Accent,2016,4950000.0,128000,Automatique,Dakar
+Volkswagen,Tiguan,2015,5200000.0,100000,Automatique,Dakar
+Kia,Sportage,2013,4350000.0,150000,Automatique,Dakar
+Toyota,Land Cruiser Prado,2015,12500000.0,100000,Manuelle,Dakar
+Hyundai,Tucson,2015,4800000.0,100000,Automatique,Dakar
+Renault,Megane,2016,2900000.0,100000,Automatique,Dakar
+Toyota,Land Cruiser Prado,2017,14700000.0,100000,Automatique,Dakar
+Citroen,C5,2010,2650000.0,100000,Manuelle,Dakar
+Chevrolet,Trax,2013,2900000.0,100000,Automatique,Dakar
+Citroen,C3,2015,3350000.0,100000,Manuelle,Dakar
+Mazda,CX-9,2016,7200000.0,100000,Automatique,Dakar
+Volkswagen,Polo,2010,3200000.0,100000,Manuelle,Dakar
+Nissan,Altima,2017,,125000,Automatique,Dakar
+Lexus,LX 570,2019,,50000,Automatique,Dakar
+Iran,Khodro Samand,2024,,90000,Manuelle,Dakar
+Hyundai,Santa Fe,2020,6500000.0,194907,Automatique,Saint–Louis
+Mazda,CX–7,2011,3200000.0,100000,Automatique,Dakar
+Jeep,Cherokee,2019,,100000,Automatique,Dakar
+BMW,X7,2021,26800000.0,73000,Automatique,Dakar
+Toyota,Auris,2015,4200000.0,100000,Manuelle,Dakar
+MINI,Countryman,2016,3300000.0,100000,Automatique,Dakar
+Toyota,Auris,2012,3650000.0,120000,Manuelle,Dakar
+Toyota,Auris,2012,3650000.0,100000,Manuelle,Dakar
+Honda,CR–V,2023,5385000.0,42000,Automatique,Dakar
+Nissan,Qashqai,2015,,105000,Automatique,Dakar
+BMW,X4,2015,7350000.0,120000,Automatique,Dakar
+Land Rover,Range Rover Velar,2021,27800000.0,94000,Automatique,Dakar
+Audi,Q8,2021,33500000.0,150000,Automatique,Dakar
+Audi,Q8,2019,21900000.0,100000,Automatique,Dakar
+Suzuki,Celerio,2024,,110000,Manuelle,Dakar
+Suzuki,Celerio,2024,2000000.0,90000,Manuelle,Dakar
+Chrysler,200,2015,,245000,Automatique,Dakar
+Jeep,Cherokee,2016,4850000.0,111000,Automatique,Dakar
+Toyota,Rav 4,2025,9600000.0,23000,Automatique,Behind berlin
+Peugeot,208,2022,,22000,Manuelle,Dakar
+Hyundai,Sonata,2019,4800000.0,0,Automatique,Dakar
+Toyota,Highlander,2014,7500000.0,100000,Automatique,Dakar
+Mercedes‒Benz,GLC,2020,22000000.0,72000,Automatique,Dakar
+Ford,Fusion,2014,2750000.0,198000,Automatique,Dakar
+Ford,Fusion,2014,2600000.0,225000,Automatique,Dakar
+Peugeot,407,2008,1600000.0,380000,Manuelle,Dakar
+Ford,Fusion,2016,3200000.0,210000,Automatique,Dakar
+GMC,Terrain,2018,6800000.0,149000,Automatique,Dakar
+Mercedes‒Benz,GLA-klasse,2015,5700000.0,198000,Automatique,Dakar
+Citroen,C-elysée,2013,2950000.0,260000,Manuelle,Dakar
+Mitsubishi,RVR,2013,4450000.0,130000,Automatique,Dakar
+Toyota,RAV4,2015,7000000.0,91600,Automatique,Dakar
+Toyota,RAV4,2016,7000000.0,120000,Automatique,Dakar
+Toyota,RAV4,2021,16000000.0,78500,Automatique,Dakar
+BMW,X5,2018,,0,Automatique,Dakar
+Hyundai,Santa Fe,2017,7500000.0,90000,Automatique,Dakar
+Mitsubishi,RVR,2015,,115000,Automatique,Dakar
+Peugeot,308,2014,,200000,Manuelle,Ziguinchor
+Jeep,Compass,2022,11500000.0,100000,Automatique,Dakar
+Toyota,RAV4,2021,19000000.0,75700,Automatique,Dahra
+Range,Rover Range Rover,2016,12800000.0,200000,Automatique,Dakar
+Range,Rover Evoque,2014,5900000.0,190000,Automatique,Dakar
+Genesis,G70,2021,18000000.0,80000,Automatique,Dakar
+Mercedes-Benz,E-Classe,2003,2970000.0,432000,Automatique,Dakar
+Toyota,Land Cruiser Prado,2019,20000000.0,130000,Automatique,Dakar
+Toyota,Land Cruiser Prado,2024,30000000.0,15100,Automatique,Dakar
+Renault,Scénic III,2013,2850000.0,7832,Manuelle,Dakar
+Dodge,Dart,2013,2450000.0,6721,Manuelle,Dabo
+Mazda,3,2016,5950000.0,7832,Manuelle,Dakar
+Toyota,Land Cruiser Prado,2016,18000000.0,130000,Automatique,Dakar
+Citroen,C4,2023,2250000.0,6832,Automatique,Dakar
+Mercedes,Benz a 180,1997,2300000.0,9421,Manuelle,Dakar
+Hyundai,Santa Fe,2017,3950000.0,6732,Automatique,Dakar
+Peugeot,2008,2013,2950000.0,3210,Manuelle,Dakar
+Toyota,Highlander,2006,4900000.0,6721,Manuelle,Dakar
+Qoros,3,2015,4500000.0,6720,Automatique,Dakar
+Renault,10,2016,8500000.0,6722,Manuelle,Dakar
+Toyota,Land Cruiser Prado,2016,18000000.0,120000,Automatique,Dahra
+Peugeot,207,2009,2900000.0,6721,Automatique,Dakar
+Dacia,Sandero,2013,2290000.0,7312,Automatique,Dakar
+Toyota,Hilux,2019,14900000.0,6732,Manuelle,Dakar
+Toyota,RAV4,2015,6900000.0,5620,Automatique,Dakar
+Toyota,Land Cruiser Prado,2016,15000000.0,88100,Automatique,Dabo
+Hyundai,Grandeur,2015,3900000.0,6720,Manuelle,Dakar
+Hyundai,i30,2019,3500000.0,5612,Manuelle,Dakar
+Toyota,RAV4,2018,9000000.0,6721,Manuelle,Dakar
+Citroen,C3 Picasso,2013,1305000.0,5621,Manuelle,Dakar
+Toyota,Hiace,2019,135000000.0,6732,Manuelle,Dakar
+Toyota,Duet,2019,,7820,Manuelle,Dakar
+Hyundai,Veloster,2018,7450000.0,6932,Manuelle,Dakar
+Kia,Sportage,2018,4900000.0,6732,Manuelle,Dakar
+BMW,7-Series,2020,23800000.0,98000,Automatique,Dakar
+Hyundai,Tucson,2015,5000000.0,110000,Automatique,Dabo
+Hyundai,Santa Fe,2019,7000000.0,84400,Automatique,Dakar
+Hyundai,Santa Fe,2017,6000000.0,100000,Automatique,Dakar
+Hyundai,Santa Fe,2020,15000000.0,100000,Automatique,Bignona
+Hyundai,Santa Fe,2015,6000000.0,83699,Automatique,Dagana
+Hyundai,Santa Fe,2013,5000000.0,100000,Automatique,Dabo
+Hyundai,Santa Fe,2015,5000000.0,84400,Automatique,Dahra
+Kia,Sorento,2019,10750000.0,118000,Automatique,Dakar
+Renault,Samsung Sm6,2018,5850000.0,61940,Automatique,Dakar
+Mazda,3,2015,3700000.0,170000,Automatique,Dakar
+BMW,X1,2021,15000000.0,19400,Automatique,Dakar
+BMW,X6 M,2015,18000000.0,85900,Automatique,Dahra
+BMW,X6 M,2015,15000000.0,76300,Automatique,Dakar
+BMW,X6,2021,20000000.0,89300,Automatique,Dabo
+BMW,X6,2015,13000000.0,119200,Automatique,Bignona
+BMW,X6,2022,18000000.0,27300,Automatique,Dabo
+BMW,X6,2015,13000000.0,100000,Automatique,Dabo
+Lexus,LX 450,2024,25424137.0,2300,Automatique,Dakar
+BMW,4-Series,2017,8350000.0,140000,Automatique,Dakar
+Ford,Ranger,2019,13500000.0,107000,Automatique,Dakar
+Jaguar,F-Pace,2019,,110000,Automatique,Dakar
+Kia,Sorento,2016,5800000.0,138000,Automatique,Dakar
+Hyundai,Tucson,2020,6000000.0,35300,Automatique,Dakar
+Hyundai,Tucson,2018,5000000.0,100000,Automatique,Dabo
+Hyundai,Tucson,2023,19000000.0,36700,Automatique,Dakar
+Hyundai,Tucson,2019,5000000.0,76200,Automatique,Dakar
+Hyundai,Tucson,2015,5000000.0,59600,Automatique,Dakar
+Hyundai,Tucson,2018,6000000.0,79100,Automatique,Dakar
+Hyundai,Tucson,2019,5000000.0,120000,Automatique,Dabo
+Hyundai,Tucson,2015,5000000.0,94500,Automatique,Dahra
+Hyundai,Tucson,2015,5000000.0,46600,Automatique,Dakar
+Hyundai,Tucson,2015,5000000.0,100000,Automatique,Dabo
+Hyundai,Tucson,2023,18000000.0,17900,Automatique,Dahra
+Hyundai,ix35,2021,13000000.0,77600,Automatique,Dabo
+Hyundai,ix35,2019,6000000.0,46500,Automatique,Dakar
+Hyundai,ix35,2021,15000000.0,21200,Automatique,Dakar
+Hyundai,ix35,2018,5800000.0,92800,Automatique,Dakar
+Hyundai,ix35,2013,4800000.0,100000,Automatique,Dabo
+Hyundai,ix35,2015,5000000.0,100000,Automatique,Dakar
+Hyundai,ix35,2015,5000000.0,62100,Automatique,Dakar
+Hyundai,ix35,2021,15000000.0,15500,Automatique,Dakar
+Hyundai,ix35,2015,5000000.0,92500,Automatique,Dabo
+Hyundai,ix35,2013,5000000.0,77200,Automatique,Dabo
+Hyundai,Tucson,2016,7500000.0,187000,Automatique,Louga
+BMW,X2 xdrive,2020,13500000.0,72709,Automatique,Dakar
+Hyundai,Tucson,2016,,187000,Automatique,Louga
+Mitsubishi,Eclipse Cross,2019,9000000.0,58099,Automatique,Dakar
+Toyota,Land Cruiser Prado,2012,7400000.0,100000,Manuelle,Dakar
+Kia,Sportage,2023,23000000.0,38400,Automatique,Dakar
+Kia,Sportage,2023,20000000.0,40000,Automatique,Dakar
+Kia,Sportage,2023,20000000.0,30000,Automatique,Dabo
+Peugeot,3008,2015,5000000.0,100000,Automatique,Dabo
+Peugeot,4008,2014,,85000,Automatique,Dakar
+Toyota,Yaris,2024,2926000.0,34000,Automatique,Dakar
+Nissan,Rogue,2010,,133000,Automatique,Dakar
+Ford,Explorer,2023,19000000.0,67400,Automatique,Dakar
+Kia,Sportage,2017,6750000.0,100000,Automatique,Dakar
+Ford,Ranger,2025,30000000.0,16800,Automatique,Dakar
+Ford,Ranger,2023,28000000.0,52800,Automatique,Dakar
+Hyundai,Tucson,2019,8000000.0,76200,Automatique,Dabo
+Hyundai,Santa Fe,2017,,150000,Automatique,Dakar
+Hyundai,Tucson,2020,10000000.0,100000,Automatique,Dakar
+Hyundai,Tucson,2015,6000000.0,99500,Automatique,Dakar
+Kia,Sportage,2023,18500000.0,70000,Automatique,Dakar
+Hyundai,Santa Fe,2024,25500000.0,33000,Automatique,Dakar
+Hyundai,Santa Fe,2024,25500000.0,35000,Automatique,Dakar
+Hyundai,Tucson,2021,18000000.0,100000,Automatique,Dakar
+Hyundai,Tucson,2018,6000000.0,65100,Automatique,Dabo
+Hyundai,Tucson,2019,6000000.0,100000,Automatique,Dakar
+Hyundai,Tucson,2018,6000000.0,45199,Automatique,Dabo
+Hyundai,Tucson,2021,15000000.0,34100,Automatique,Dakar
+Mercedes‒Benz,GLE,2018,18500000.0,70000,Automatique,Dakar
+Toyota,Highlander,2022,15000000.0,130000,Automatique,Dabo
+BMW,X5,2019,27000000.0,100000,Automatique,Dakar
+Toyota,Highlander,2024,18000000.0,25600,Automatique,Dabo
+Toyota,Highlander,2017,7000000.0,66300,Automatique,Dakar
+Toyota,Highlander,2015,5800000.0,130000,Automatique,Dakar
+Toyota,Highlander,2017,6000000.0,89100,Automatique,Dahra
+BMW,X7,2022,28000000.0,37200,Automatique,Dakar
+Chevrolet,Trax,2018,4800000.0,90000,Automatique,Dakar
+BMW,X5,2019,27000000.0,80000,Automatique,Dakar
+Hyundai,Santa Fe,2024,25500000.0,30000,Automatique,Dakar
+Hyundai,Elantra,2015,3700000.0,100000,Automatique,Dakar
+Toyota,Highlander,2014,7000000.0,100000,Automatique,Dakar
+Toyota,Land Cruiser Prado,2012,7350000.0,100000,Manuelle,Dakar
+Range,Rover Range Rover,2016,8900000.0,100000,Automatique,Dakar
+BMW,X7,2020,25000000.0,100000,Automatique,Dakar
+BMW,X7,2022,20000000.0,61000,Automatique,Dakar
+BMW,7-Series,2021,28000000.0,100000,Automatique,Dakar
+Hyundai,Tucson,2018,5700000.0,100000,Automatique,Dakar
+Citroen,C3,2011,2950000.0,100000,Manuelle,Dakar
+BMW,7-Series,2023,28000000.0,65900,Automatique,Dakar
+MINI,Cooper,2013,3350000.0,100000,Manuelle,Dakar
+Kia,Sportage,2017,7800000.0,100000,Automatique,Dakar
+Kia,Forte,2016,4000000.0,100000,Automatique,Dakar
+Kia,Sportage,2017,6650000.0,100000,Automatique,Dakar
+Buick,Encore,2016,4950000.0,140000,Automatique,Dakar
+Hyundai,Santa Fe,2020,12000000.0,69000,Automatique,Dakar
+Hyundai,Santa Fe,2014,4950000.0,100000,Automatique,Dakar
+BMW,X1,2022,18000000.0,100000,Automatique,Dabo
+Kia,Sorento,2012,2700000.0,100000,Automatique,Dakar
+Toyota,RAV4,2016,5950000.0,100000,Automatique,Dakar
+Hyundai,Santa Fe,2013,3800000.0,100000,Automatique,Dakar
+Hyundai,Santa Fe,2017,,140000,Automatique,Dakar
+Hyundai,Starex,2017,7800000.0,126000,Automatique,Dakar
+Mercedes‒Benz,C–Class,2021,18000000.0,44500,Automatique,Dabo
+Mercedes‒Benz,C–Class,2024,25000000.0,45700,Automatique,Diofior
+Jeep,Grand Cherokee,2021,19500000.0,35000,Automatique,Dakar
+Land Rover,Range Rover Velar,2021,27800000.0,90000,Automatique,Dakar
+Audi,Q8,2021,34800000.0,150000,Automatique,Dakar
+Ford,Fusion,2014,2500000.0,100000,Automatique,Dakar
+Peugeot,208,2018,3800000.0,100000,Manuelle,Dakar
+Nissan,X–Trail,2016,4900000.0,100000,Automatique,Dakar
+Changan,CS55,2026,25000000.0,2900,Automatique,Dakar
+Changan,CS55,2022,19000000.0,32600,Automatique,Dakar
+Changan,CS35,2020,9000000.0,44300,Automatique,Dakar
+Changan,CS35,2022,15000000.0,53099,Automatique,Dakar
+Changan,CS75,2022,20000000.0,63700,Automatique,Dabo
+Changan,CS75,2024,20000000.0,18400,Automatique,Dakar
+Changan,CS75,2024,20000000.0,14300,Automatique,Dakar
+Changan,CS75,2025,25000000.0,11200,Automatique,Dakar
+Kia,Forte,2015,3500000.0,115000,Automatique,Dakar
+Peugeot,308,2016,4000000.0,121000,Manuelle,Dakar
+Changan,Hunter,2024,18000000.0,33400,Automatique,Dakar
+Changan,CS55,2026,25000000.0,10300,Automatique,Dabo
+Changan,CS75,2023,18000000.0,22100,Automatique,Dakar
+BMW,X3,2018,,124000,Automatique,Rufisque
+Kia,Sportage,2023,18000000.0,19900,Automatique,Dakar
+Kia,Sportage,2015,4500000.0,100000,Automatique,Dakar
+FORD,MUSTANG,2016,,100000,Automatique,Thiès
+Kia,Sportage,2016,5000000.0,100000,Automatique,Dakar
+Kia,Sportage,2021,15000000.0,100000,Automatique,Dabo
+Kia,Sportage,2021,15000000.0,28700,Automatique,Dakar
+Kia,Sportage,2016,5000000.0,49100,Automatique,Dakar
+Kia,Sportage,2018,13000000.0,90300,Automatique,Dakar
+Hyundai,Tucson,2017,,10569,Automatique,Dakar
+Mercedes‒Benz,250,2017,11800000.0,219000,Automatique,Sedhiou
+Mazda,CX-5,2017,,250000,Manuelle,Damniadio
+SsangYong,Tivoli,2017,7300000.0,185000,Automatique,Dakar
+Renault,Samsung Sm6,2016,7200000.0,135982,Automatique,Dakar
+Chevrolet,Orlando,2017,7900000.0,96000,Automatique,Dakar
+Ford,Focus,2012,,230000,Automatique,Rufisque
+Toyota,Rav 4,2014,,107636,Manuelle,Kebemer
+Skoda,Karoq,2024,12000000.0,17900,Automatique,Dahra
+Fiat,600,2026,7500000.0,9200,Automatique,Touba
+Peugeot,5008,2020,,110000,Manuelle,Kahone
+Ford,Fiesta ST,2019,5000000.0,120000,Manuelle,Kanel
+Volkswagen,Taro,2025,17000000.0,24900,Automatique,Ziguinchor
+Honda,CR–V,2020,18000000.0,62909,Automatique,Dabo
+Suzuki,Wagon,1990,2000000.0,176210,Manuelle,Tambacounda
+Renault,Duster,2017,,96000,Manuelle,Dakar
+Volkswagen,Touran,2009,5000000.0,22000,Automatique,Behind berlin
+Suzuki,Jimny,2023,4100000.0,36000,Automatique,Dakar
+Hyundai,Tucson,2023,9000000.0,64500,Automatique,Dakar
+Hyundai,Tucson,2020,10000000.0,77100,Automatique,Dakar
+Hyundai,Tucson,2023,9000000.0,59000,Automatique,Dahra
+Hyundai,Palisade,2023,15000000.0,46300,Automatique,Dakar
+Hyundai,ix35,2015,5000000.0,68200,Automatique,Dakar
+Hyundai,Santa Fe,2017,5000000.0,93200,Automatique,Dakar
+Hyundai,Santa Fe,2023,8000000.0,59100,Automatique,Dakar
+Changan,CS75,2020,9000000.0,96199,Automatique,Dagana
+Changan,CS75,2023,7000000.0,14400,Automatique,Dabo
+Changan,CS75,2023,8000000.0,22100,Automatique,Dakar
+Changan,CS55,2022,8000000.0,43400,Automatique,Dakar
+Mercedes‒Benz,AMG GLC Coupe,2022,35000000.0,86000,Automatique,Dakar
+Land Rover,Range Rover Velar,2021,27500000.0,98000,Automatique,Dakar
+Renault,Qm6,2017,10000000.0,40172,Automatique,Dakar
+Hyundai,Tucson,2019,9950000.0,129001,Automatique,Dakar
+Toyota,Highlander,2015,5800000.0,100000,Automatique,Dakar
+Mitsubishi,L200,2023,,80000,Manuelle,Dakar
+Toyota,RAV4,2021,,50000,Automatique,Dakar
+Toyota,Highlander,2018,6000000.0,120000,Automatique,Dakar
+Toyota,Land Cruiser Prado,2018,19000000.0,70500,Automatique,Dakar
+Toyota,4Runner,2019,15000000.0,120000,Automatique,Dakar
+Toyota,Land Cruiser,2022,25000000.0,34900,Automatique,Dakar
+Toyota,Land Cruiser Prado,2015,18000000.0,100000,Automatique,Dakar
+Toyota,RAV4,2019,15000000.0,81000,Automatique,Dabo
+Toyota,Highlander,2017,7000000.0,100000,Automatique,Dakar
+Toyota,RAV4,2015,10000000.0,100000,Automatique,Dakar
+Toyota,RAV4,2013,7000000.0,130000,Automatique,Dakar
+Aurus,Senat,2009,3800000.0,196800,Manuelle,Dakar
+Ford,Escape,2014,,120000,Automatique,Dakar
+Ford,Edge,2026,19000000.0,4800,Automatique,Dakar
+Ford,Edge,2016,9000000.0,130000,Automatique,Dagana
+Ford,Edge,2021,12000000.0,71200,Automatique,Dakar
+Ford,Explorer,2023,15000000.0,71200,Automatique,Dakar
+Ford,Mondeo,2026,15000000.0,9700,Automatique,Dakar
+Ford,Ranger,2023,18000000.0,27000,Automatique,Dakar
+Ford,Explorer,2017,7000000.0,120000,Automatique,Dabo
+Kia,Seltos,2023,15000000.0,60400,Automatique,Dagana
+Toyota,Land Cruiser Prado,2018,15000000.0,100000,Automatique,Dakar
+Toyota,Land Cruiser,2008,,265900,Manuelle,Dakar
+Nissan,Qashqai,2019,7000000.0,100000,Manuelle,Dakar
+Nissan,Qashqai,2019,6000000.0,100000,Manuelle,Dakar
+Nissan,Qashqai,2016,4500000.0,100000,Manuelle,Dakar
+Nissan,Qashqai,2008,3000000.0,130000,Manuelle,Dakar
+Nissan,Qashqai,2016,6000000.0,50000,Automatique,Dakar
+Nissan,Qashqai,2019,5000000.0,98791,Automatique,Dakar
+Nissan,Qashqai,2014,4800000.0,100000,Manuelle,Dakar
+Chevrolet,Prizm,2015,950000.0,182456,Automatique,Dakar
+Toyota,Prius v (+),1990,900000.0,240000,Automatique,Dakar
+Dodge,Aries,2019,1900000.0,123000,Automatique,Dakar
+Toyota,Hilux,2022,4800000.0,142369,Automatique,Dakar
+Ford,Aspire,2018,1800000.0,144586,Automatique,Dakar
+Volkswagen,Caddy,2013,1550000.0,159868,Automatique,Dakar
+Toyota,Vitz,2018,1100000.0,123000,Automatique,Dakar
+Mercedes-Benz,A200,2018,2950000.0,123000,Automatique,Dakar
+Hyundai,Tucson,2019,7000000.0,90000,Manuelle,Dakar
+Volkswagen,California,2022,22000000.0,24000,Automatique,Dakar
+BMW,X3,2019,11000000.0,123000,Automatique,Dakar
+Mercedes‒Benz,GLE,2023,39000000.0,123000,Automatique,Dakar
+Hyundai,Tucson,2021,9000000.0,82000,Automatique,Dabo
+Porsche,Macan,2017,11500000.0,55689,Automatique,Dakar
+Hyundai,Tucson,2017,4500000.0,201000,Automatique,Dakar
+Kia,Sportage,2020,8000000.0,166589,Automatique,Dakar
+Chevrolet,Corolado,2025,25000000.0,88258,Automatique,Dakar
+Mercedes‒Benz,GLE,2016,20000000.0,126589,Automatique,Dakar
+Land Rover,Range Rover Sport,2023,38500000.0,123000,Automatique,Dakar
+Toyota,Rav 4,2018,6000000.0,123000,Automatique,Dakar
+Jeep,Wrangler,2020,36000000.0,96700,Automatique,Dakar
+Hyundai,Tucson,2018,6000000.0,100000,Manuelle,Dakar
+Jeep,Wrangler,2018,45000000.0,42002,Automatique,Dakar
+BMW,X5,2024,35500000.0,123000,Automatique,Dakar
+Ford,F–150,2022,27000000.0,59689,Automatique,Dakar
+Mercedes‒Benz,GLE,2020,67000000.0,85000,Automatique,Dakar
+Jeep,Wrangler,2019,19000000.0,123000,Automatique,Dakar
+Mercedes‒Benz,GLE,2026,62500000.0,123000,Automatique,Dakar
+BYD,F0,2026,23000000.0,19000,Automatique,Dakar
+Toyota,Highlander,2025,37000000.0,66589,Automatique,Dakar
+Rolls-Royce,Silver Spirit,2024,,77000,Automatique,Dakar
+Mercedes-Benz,GLC 250D,2022,31000000.0,123000,Automatique,Dakar
+Hyundai,Tucson,2020,6000000.0,86179,Automatique,Dakar
+Mazda,CX-9,2016,8100000.0,75000,Automatique,Dakar
+Hyundai,Tucson,2024,13000000.0,31000,Automatique,Dakar
+Hyundai,Tucson,2022,6000000.0,100000,Automatique,Dabo
+Honda,HR–V,2024,6000000.0,20415,Automatique,Dabo
+Hyundai,Tucson,2021,,132846,Automatique,Dakar
+Honda,CR–V,2011,4800000.0,100000,Automatique,Dakar
+Honda,CR–V,2015,4800000.0,100000,Manuelle,Dakar
+Kia,Sportage,2015,4800000.0,118345,Automatique,Dakar
+Mitsubishi,ASX,2024,,9500,Automatique,Dakar
+MG,RX5,2022,10350000.0,73000,Automatique,Dakar
+Kia,Morning,2016,5300000.0,98165,Automatique,Dakar
+Toyota,Land Cruiser,2011,18000000.0,100000,Automatique,Dakar
+Toyota,Land Cruiser,2010,15000000.0,100000,Automatique,Dakar
+Toyota,Land Cruiser,2016,15000000.0,100000,Automatique,Dakar
+Toyota,RAV4,2022,6000000.0,58980,Automatique,Dakar
+Toyota,RAV4,2022,5000000.0,98200,Automatique,Dakar
+Toyota,RAV4,2022,5000000.0,81952,Automatique,Dabo
+Toyota,RAV4,2013,4800000.0,100000,Manuelle,Dabo
+Toyota,RAV4,2021,5000000.0,100000,Automatique,Dabo
+Hyundai,Santa Fe,2021,6000000.0,100000,Automatique,Dakar
+Kia,Sportage,2023,6000000.0,24000,Automatique,Dakar
+Peugeot,3008,2022,5000000.0,65000,Automatique,Dakar
+Peugeot,3008,2021,5000000.0,91568,Automatique,Dakar
+Peugeot,3008,2022,6000000.0,92000,Automatique,Dakar
+Jeep,Cherokee,2019,6500000.0,105000,Automatique,Dakar
+Jeep,Wrangler,2019,8000000.0,90000,Automatique,Dabo
+Jeep,Wrangler,2008,7000000.0,100000,Automatique,Dakar
+Jeep,Wrangler,2022,8000000.0,40000,Automatique,Dakar
+Citroen,C4,2024,5000000.0,73104,Automatique,Dakar
+Citroen,C4,2021,5000000.0,72000,Automatique,Dahra
+Citroen,C4,2022,5000000.0,43000,Manuelle,Dakar
+Citroen,C4,2021,5000000.0,80000,Manuelle,Dakar
+Citroen,C4,2016,3800000.0,100000,Manuelle,Dakar
+Citroen,C4,2024,6000000.0,22840,Automatique,Dahra
+Citroen,C4,2017,4000000.0,100000,Manuelle,Dakar
+Citroen,C4,2022,5000000.0,65000,Automatique,Dakar
+Citroen,C4,2025,6000000.0,21000,Automatique,Dakar
+Hyundai,Tucson,2017,5000000.0,100000,Manuelle,Dakar
+Hyundai,Tucson,2019,6000000.0,96027,Automatique,Dabo
+Volkswagen,Touareg,2020,,63000,Automatique,Mbour
+Hyundai,Tucson,2019,5000000.0,90000,Manuelle,Dakar
+Hyundai,Tucson,2021,6000000.0,51116,Automatique,Dakar
+Hyundai,Santa Fe,2017,6000000.0,100000,Manuelle,Dakar
+Nissan,Juke,2013,2500000.0,5432,Manuelle,Dakar
+Mazda,CX-5,2016,8700000.0,2741,Manuelle,Dakar
+Ford,Fusion,2016,2950000.0,5421,Manuelle,Dakar
+Ford,Edge,2016,4950000.0,5632,Automatique,Dakar
+FORD,MUSTANG,2014,,130000,Automatique,Rufisque
+Mitsubishi,Eclipse Cross,2024,7000000.0,38550,Automatique,Dabo
+BMW,X6,2020,29000000.0,100000,Automatique,Dakar
+Nissan,Qashqai,2015,5000000.0,100000,Manuelle,Dakar
+Nissan,Qashqai,2022,6000000.0,95000,Automatique,Dakar
+BYD,G6,2024,,49000,Automatique,Dakar
+Nissan,Navara,2017,8000000.0,100000,Manuelle,Dakar
+Nissan,Navara,2016,9000000.0,100000,Automatique,Dakar
+Nissan,Qashqai,2019,5000000.0,100000,Manuelle,Dakar
+Nissan,X–Trail,2015,5000000.0,100000,Manuelle,Dakar
+Nissan,X–Trail,2017,5000000.0,100000,Automatique,Dakar
+Nissan,Pulsar,2016,4800000.0,100000,Manuelle,Dakar
+Nissan,Qashqai,2022,5000000.0,100000,Manuelle,Dakar
+Nissan,Qashqai,2018,5000000.0,69000,Manuelle,Dakar
+Kia,Sportage,2011,4800000.0,100000,Manuelle,Dakar
+Kia,Sportage,2017,5000000.0,100000,Manuelle,Dakar
+Hyundai,Tucson,2025,6000000.0,23914,Manuelle,Dakar
+Kia,Sportage,2019,5000000.0,100000,Automatique,Dakar
+Hyundai,Tucson,2021,6000000.0,100000,Automatique,Dakar
+Hyundai,Tucson,2024,5000000.0,6000,Manuelle,Dakar
+Hyundai,Tucson,2021,5000000.0,100000,Manuelle,Dakar
+Hyundai,Tucson,2021,5000000.0,95870,Manuelle,Dakar
+Hyundai,Tucson,2019,5000000.0,100000,Manuelle,Dakar
+Hyundai,Tucson,2019,4800000.0,55281,Manuelle,Dabo
+Hyundai,Tucson,2017,5000000.0,71000,Automatique,Dabo
+Nissan,Navara,2018,10000000.0,65000,Automatique,Dakar
+Toyota,Land Cruiser Prado,2018,12000000.0,59000,Automatique,Dakar
+Hyundai,Santa Fe,2020,6000000.0,85000,Manuelle,Dakar
+Hyundai,Santa Fe,2017,5000000.0,100000,Manuelle,Dakar
+Hyundai,Tucson,2019,5000000.0,55281,Manuelle,Dakar
+Kia,Sportage,2022,6000000.0,60083,Automatique,Dakar
+Kia,Sportage,2025,7000000.0,33373,Manuelle,Dahra
+Kia,Sportage,2022,6000000.0,100000,Automatique,Dabo
+Kia,Sportage,2014,4000000.0,100000,Manuelle,Dagana
+Nissan,Qashqai,2020,4800000.0,100000,Manuelle,Dakar
+Nissan,Qashqai,2014,5000000.0,100000,Automatique,Dabo
+Toyota,RAV4,2016,5000000.0,100000,Manuelle,Dakar
+Mazda,CX-5,2013,4000000.0,100000,Manuelle,Dabo
+Nissan,Qashqai,2019,6000000.0,92563,Manuelle,Dakar
+Nissan,Qashqai,2022,5800000.0,56957,Manuelle,Dabo
+Nissan,Qashqai,2021,5000000.0,38900,Automatique,Dakar
+BMW,X6 M,2023,10000000.0,50000,Automatique,Dakar
+BMW,X6 M,2020,10000000.0,26000,Automatique,Dakar
+Renault,Koleos,2017,,130000,Automatique,Dakar
+BMW,X6,2011,8000000.0,100000,Automatique,Dakar
+BMW,X6,2016,10000000.0,40000,Automatique,Dakar
+BMW,ix,2023,6000000.0,31000,Automatique,Dakar
+BMW,X7,2023,30000000.0,31399,Automatique,Dakar
+BMW,X7,2024,30000000.0,12000,Automatique,Dakar
+BMW,X7,2020,25000000.0,73000,Automatique,Dakar
+Nissan,Juke,2025,5800000.0,29000,Automatique,Dakar
+Nissan,Juke,2011,4000000.0,100000,Manuelle,Dakar
+Mitsubishi,Mirage,2017,4800000.0,125735,Automatique,Dakar
+Peugeot,208,2025,4500000.0,25000,Manuelle,Dabo
+Peugeot,408,2025,8000000.0,47450,Automatique,Dakar
+Peugeot,3008,2022,5000000.0,89000,Automatique,Dakar
+Peugeot,3008,2019,6000000.0,77856,Automatique,Dakar
+Peugeot,3008,2022,5800000.0,100000,Automatique,Diofior
+Peugeot,3008,2018,5000000.0,83700,Automatique,Dakar
+Peugeot,3008,2020,5000000.0,70926,Automatique,Dakar
+Peugeot,3008,2021,6000000.0,72450,Automatique,Dabo
+Peugeot,3008,2019,5000000.0,100000,Automatique,Dakar
+Hyundai,Tucson,2015,,100000,Automatique,Dakar
+Peugeot,3008,2026,8000000.0,11000,Automatique,Dakar
+Peugeot,3008,2024,5000000.0,28000,Automatique,Dakar
+Peugeot,3008,2025,6000000.0,25000,Automatique,Dakar
+Peugeot,3008,2017,5000000.0,99000,Manuelle,Dabo
+Peugeot,3008,2017,5000000.0,93000,Automatique,Dakar
+Hyundai,Tucson,2024,6000000.0,6000,Manuelle,Dakar
+Renault,Megane,2022,5000000.0,100000,Manuelle,Dakar
+Renault,Megane,2016,4800000.0,100000,Manuelle,Dakar
+Renault,Megane,2020,4500000.0,50917,Manuelle,Dakar
+Hyundai,EON,2024,,21000,Automatique,Dakar
+BYD,S6,2023,,46000,Automatique,Dakar
+Renault,Megane,2020,4500000.0,23187,Automatique,Dakar
+Renault,Megane,2020,5000000.0,100000,Automatique,Dakar
+Renault,Megane,2022,5000000.0,61000,Manuelle,Dabo
+Renault,Megane,2021,5000000.0,98000,Automatique,Dakar
+Renault,Megane,2020,6000000.0,51200,Automatique,Dakar
+Renault,Megane,2022,6000000.0,72000,Automatique,Dakar
+Renault,Megane,2014,3800000.0,100000,Automatique,Dabo
+Haval,H6,2016,8750000.0,43000,Automatique,Dakar
+Zotye,T600,2017,8750000.0,48000,Automatique,Dakar
+Renault,Megane,2018,5000000.0,100000,Automatique,Dakar
+Renault,Clio,2024,4800000.0,32715,Manuelle,Dakar
+Renault,Clio,2025,6000000.0,32400,Automatique,Dakar
+Renault,Clio,2021,4500000.0,91088,Manuelle,Dakar
+Renault,Clio,2014,4000000.0,100000,Manuelle,Dakar
+Hyundai,i30,2021,5000000.0,39416,Manuelle,Dakar
+Hyundai,ix35,2012,4500000.0,90000,Manuelle,Dakar
+Hyundai,Santa Fe,2022,7000000.0,68500,Automatique,Dabo
+Hyundai,Santa Fe,2021,7000000.0,73000,Automatique,Dakar
+Hyundai,Santa Fe,2022,7000000.0,90959,Automatique,Dakar
+Hyundai,Santa Fe,2021,7000000.0,100000,Automatique,Dakar
+Hyundai,Tucson,2022,6000000.0,69543,Automatique,Dabo
+Hyundai,Tucson,2022,5800000.0,100000,Automatique,Dabo
+Hyundai,Tucson,2020,5000000.0,83518,Manuelle,Dakar
+Hyundai,Tucson,2022,5800000.0,75000,Manuelle,Dakar
+Hyundai,Tucson,2022,6000000.0,100000,Automatique,Dakar
+Hyundai,Tucson,2016,5000000.0,100000,Manuelle,Dabo
+Ford,Escape,2015,,100000,Automatique,Dakar
+Nissan,Navara,2019,7000000.0,100000,Automatique,Dabo
+Nissan,Navara,2016,5500000.0,100000,Automatique,Dabo
+Nissan,Navara,2008,4800000.0,150000,Manuelle,Dahra
+Mitsubishi,Outlander,2026,15000000.0,3500,Automatique,Dakar
+Isuzu,D–MAX,2025,10000000.0,23682,Manuelle,Dabo
+Isuzu,D–MAX,2021,8000000.0,100000,Manuelle,Dakar
+Kia,Sorento,2021,,40000,Automatique,Dakar
+Isuzu,D–MAX,2024,9000000.0,70632,Manuelle,Dakar
+Mercedes-Benz,GLC 250D,2023,,0,Automatique,Dakar
+Jeep,Grand Cherokee,2021,,30000,Automatique,Dakar
+Isuzu,D–MAX,2013,5000000.0,100000,Automatique,Dakar
+Toyota,Hilux,2018,7000000.0,100000,Manuelle,Dabo
+Mitsubishi,L200,2021,10000000.0,78000,Manuelle,Dakar
+Mitsubishi,L200,2021,8000000.0,25000,Manuelle,Dakar
+Ford,Ranger,2024,15000000.0,57903,Automatique,Dakar
+Ford,Ranger,2023,18000000.0,69000,Automatique,Dabo
+Ford,Ranger,2021,10000000.0,100000,Automatique,Dabo
+Ford,Ranger,2025,14000000.0,54260,Automatique,Bignona
+Ford,Ranger,2021,15000000.0,90000,Automatique,Dakar
+Toyota,Hilux,2020,,87000,Manuelle,Dakar
+Ford,Ranger,2020,13000000.0,92101,Automatique,Dakar
+Ford,Ranger,2021,15000000.0,93898,Automatique,Dabo
+Tesla,Model S,2021,,90000,Automatique,Dakar
+Kia,Sportage,2022,7000000.0,60083,Automatique,Dabo
+Kia,Sportage,2016,4800000.0,100000,Manuelle,Dakar
+Kia,Sportage,2017,4800000.0,34414,Manuelle,Dabo
+Ford,Focus,2012,,114000,Automatique,Dakar
+Kia,Sportage,2024,7000000.0,24800,Automatique,Dakar
+Kia,Sportage,2022,7000000.0,83000,Automatique,Dabo
+Mercedes‒Benz,C–Class,2024,15000000.0,73000,Automatique,Dakar
+Peugeot,207,2011,2950000.0,636000,Manuelle,Diofior
+Mercedes‒Benz,C–Class,2022,12000000.0,60000,Automatique,Dakar
+Mercedes‒Benz,C–Class,2021,15000000.0,50000,Automatique,Dakar
+Hyundai,Elantra,2013,,200000,Manuelle,Dakar
+Citroen,C3 Aircross,2019,3500000.0,58000,Manuelle,Dakar
+Renault,Clio,2021,5000000.0,100000,Manuelle,Dakar
+Renault,Clio,2022,5000000.0,67951,Manuelle,Dabo
+Renault,Clio,2021,5000000.0,89000,Manuelle,Dabo
+Renault,Clio,2020,4800000.0,78650,Manuelle,Dabo
+Peugeot,2008,2020,5000000.0,89000,Automatique,Dakar
+Peugeot,3008,2017,5000000.0,100000,Manuelle,Dakar
+Peugeot,3008,2018,5000000.0,100000,Manuelle,Dabo
+Honda,CR–V,2023,,242000,Automatique,Dakar
+Peugeot,5008,2020,5000000.0,100000,Manuelle,Dabo
+Lexus,ES,2023,8567000.0,42000,Automatique,Dakar
+BMW,ix,2023,15000000.0,71500,Automatique,Dakar
+BMW,X4,2015,9000000.0,100000,Automatique,Dakar
+Hyundai,Tucson,2022,6000000.0,69543,Automatique,Dakar
+Hyundai,Tucson,2016,5000000.0,100000,Manuelle,Dakar
+Hyundai,Tucson,2021,5000000.0,68000,Automatique,Dakar
+Hyundai,Tucson,2021,6000000.0,95875,Manuelle,Dakar
+Hyundai,Tucson,2021,5000000.0,51163,Manuelle,Dakar
+Toyota,Hilux,2019,12000000.0,26926,Manuelle,Dakar
+Toyota,C-HR,2017,6000000.0,100000,Automatique,Bignona
+Toyota,C-HR,2024,6000000.0,17250,Automatique,Dakar
+Ford,Transitconnect,2020,6500000.0,27500,Automatique,Dakar
+Toyota,Land Cruiser Prado,2016,13000000.0,99000,Automatique,Dakar
+Toyota,Land Cruiser Prado,2018,10000000.0,59000,Automatique,Dakar
+Mitsubishi,L200,2022,8000000.0,50439,Manuelle,Dakar
+Mitsubishi,L200,2021,8000000.0,25000,Manuelle,Dabo
+Mitsubishi,L200,2020,10000000.0,100000,Manuelle,Dakar
+Mitsubishi,Eclipse Cross,2023,5800000.0,100000,Automatique,Dakar
+Kia,Sportage,2023,6000000.0,77000,Automatique,Dabo
+Ford,Ranger,2023,12000000.0,58642,Automatique,Dabo
+Ford,Ranger,2019,13000000.0,82500,Automatique,Dakar
+Peugeot,5008,2019,7000000.0,97360,Automatique,Dakar
+Peugeot,5008,2020,6000000.0,100000,Automatique,Dabo
+Peugeot,5008,2020,6000000.0,100000,Automatique,Dakar
+Peugeot,2008,2020,6000000.0,100000,Manuelle,Dabo
+Peugeot,3008,2018,5000000.0,90000,Manuelle,Dakar
+Renault,Megane,2022,6000000.0,89000,Automatique,Dahra
+Renault,Megane,2019,5000000.0,100000,Manuelle,Dabo
+Renault,Megane,2022,7000000.0,17150,Automatique,Dabo
+Renault,Megane,2016,5000000.0,99000,Manuelle,Dakar
+Hyundai,Accent,2017,5300000.0,105994,Automatique,Dakar
+Renault,Clio,2021,4500000.0,38000,Automatique,Dabo
+Renault,Clio,2018,4500000.0,100000,Manuelle,Dakar
+Peugeot,3008,2022,6000000.0,69850,Manuelle,Dakar
+Peugeot,3008,2017,5000000.0,100000,Manuelle,Dabo
+Peugeot,3008,2017,6000000.0,93000,Automatique,Dabo
+Kia,Cee'd,2020,5000000.0,55000,Manuelle,Dabo
+Kia,Sportage,2020,6000000.0,79930,Manuelle,Dabo
+BMW,X7,2024,25000000.0,12000,Automatique,Dakar
+BMW,X6,2020,18000000.0,61000,Automatique,Dakar
+Mazda,3,2013,,187000,Automatique,Dakar
+Hyundai,Tucson,2017,8400000.0,75000,Automatique,Dakar
+BMW,X6,2023,18000000.0,52900,Automatique,Dakar
+BMW,X6,2016,8000000.0,99000,Automatique,Dabo
+BMW,X6,2016,10000000.0,100000,Automatique,Dakar
+Ford,Ranger,2022,15000000.0,12501,Automatique,Dakar
+Kia,Cee'd,2024,4800000.0,42126,Manuelle,Dakar
+Ford,Ranger,2020,15000000.0,99000,Automatique,Dakar
+Ford,Ranger,2020,10000000.0,92101,Automatique,Dakar
+Ford,Ranger,2016,8000000.0,99000,Manuelle,Dakar
+Toyota,Hilux,2023,4520000.0,41000,Automatique,Dakar
+Nissan,Qashqai,2023,6000000.0,87000,Automatique,Dakar
+Nissan,Qashqai,2018,6000000.0,72800,Manuelle,Dabo
+Dacia,Logan,2019,,0,Manuelle,Dakar
+Hyundai,Santa Fe,2019,,0,Automatique,Dakar
+Mercedes‒Benz,GLC,2019,,0,Automatique,Dakar
+Hyundai,Santa Fe,2016,,0,Automatique,Dakar
+Hyundai,Santa Fe,2023,,0,Automatique,Dakar
+Hyundai,Coupé,2019,,0,Automatique,Dakar
+Range,Rover Range Rover,2014,,120000,Automatique,Dakar
+Mazda,CX-9,2019,,0,Automatique,Dakar
+Hyundai,Tucson,2026,,0,Automatique,Dakar
+Nissan,Qashqai,2015,5000000.0,82984,Automatique,Dakar
+Nissan,Qashqai,2022,6000000.0,72200,Automatique,Dabo
+Nissan,Qashqai,2020,5000000.0,90000,Manuelle,Dakar
+Nissan,Qashqai,2017,5000000.0,100000,Manuelle,Dakar
+Peugeot,3008,2020,5000000.0,100000,Automatique,Dabo
+Peugeot,3008,2019,6000000.0,100000,Automatique,Dakar
+Tesla,Model X,2023,5640000.0,36000,Automatique,Dakar
+Saturn,VUE,2011,,126000,Automatique,Rufisque
+Kia,Sportage,2024,6000000.0,60050,Automatique,Dabo
+Kia,Sportage,2023,6000000.0,51656,Automatique,Dabo
+Kia,Sportage,2017,5000000.0,69806,Manuelle,Dabo
+Mercedes‒Benz,S–Class,2022,25000000.0,90000,Automatique,Dabo
+BMW,X7,2021,20000000.0,100000,Automatique,Dakar
+BMW,X5,2017,15000000.0,80000,Automatique,Dabo
+BMW,X5,2017,6000000.0,99000,Automatique,Dabo
+BMW,X3,2020,13000000.0,62600,Automatique,Dabo
+BMW,5–Series,2024,7000000.0,45430,Automatique,Dakar
+BMW,116,2021,5000000.0,99000,Manuelle,Dakar
+BMW,M4,2021,12000000.0,22000,Automatique,Dakar
+Renault,Clio,2018,5000000.0,280000,Automatique,Thiès
+Peugeot,5008,2016,5500000.0,152000,Manuelle,Thiès
+BMW,216,2024,6000000.0,55000,Automatique,Dakar
+BMW,4-Series,2018,6000000.0,99000,Automatique,Dakar
+BMW,X5,2009,5000000.0,99000,Automatique,Dabo
+Mitsubishi,Grandis,2026,7000000.0,4758,Automatique,Dagana
+Hyundai,Tucson,2020,6000000.0,83518,Manuelle,Dabo
+Hyundai,Tucson,2019,5800000.0,100000,Manuelle,Dabo
+Hyundai,Tucson,2022,6000000.0,71538,Automatique,Dakar
+Mitsubishi,Eclipse Cross,2022,6000000.0,82000,Automatique,Dagana
+Citroen,C4,2023,4800000.0,92000,Automatique,Dabo
+Ford,Fusion,2017,,90000,Automatique,Dakar
+Toyota,Camry,2011,2500000.0,100000,Manuelle,Dakar
+Citroen,C5,2020,6000000.0,135000,Automatique,Dakar
+Jeep,CJ,2022,15000000.0,84000,Automatique,Dabo
+Ford,Explorer,2017,5950000.0,7430,Manuelle,Dakar
+Chevrolet,Trax,2013,1950000.0,4632,Automatique,Dakar
+Nissan,Murano,2020,7750000.0,90000,Automatique,Dakar
+Nissan,Maxima,2012,1500000.0,6421,Manuelle,Dakar
+Peugeot,3008,2004,3850000.0,9040,Manuelle,Dahra
+Hyundai,Santa Fe,2016,6950000.0,6830,Automatique,Dakar
+Land Rover,Range Rover Vogue,2023,50000000.0,57000,Automatique,Dakar
+Hyundai,Tucson,2022,5000000.0,75000,Manuelle,Dabo
+Ford,Explorer,2013,2900000.0,6737,Manuelle,Dakar
+Citroen,DS4,2013,3650000.0,6732,Manuelle,Dakar
+Toyota,Corolla,2024,2830000.0,32000,Automatique,Dakar
+BMW,X6,2016,12000000.0,80000,Automatique,Dakar
+BMW,X2,2019,,110000,Automatique,Dakar
+Peugeot,2008,2020,5000000.0,65308,Manuelle,Dakar
+Peugeot,3008,2018,5000000.0,85000,Manuelle,Dabo
+Hyundai,Tucson,2018,5000000.0,70000,Manuelle,Dabo
+Kia,Sportage,2020,4800000.0,99000,Manuelle,Dakar
+Hyundai,Tucson,2021,5000000.0,51163,Manuelle,Dabo
+Nissan,Navara,2019,13000000.0,145000,Automatique,Dabo
+Nissan,Navara,2021,10000000.0,108000,Automatique,Bignona
+Ford,Ranger,2020,12000000.0,92101,Automatique,Dabo
+Mercedes‒Benz,S–Class,2012,6500000.0,99000,Automatique,Dakar
+Kia,Sorento,2019,10500000.0,100000,Automatique,Dakar
+Kia,Sportage,2025,6000000.0,33373,Manuelle,Fatick
+Hyundai,Tucson,2021,5000000.0,134000,Automatique,Dagana
+Hyundai,Tucson,2021,6000000.0,51163,Manuelle,Dabo
+Hyundai,Tucson,2020,5000000.0,80000,Automatique,Dabo
+Toyota,Land Cruiser,2022,7360000.0,42000,Automatique,Dakar
+Peugeot,5008,2018,,182741,Automatique,Dakar
+Hyundai,Tucson,2021,6000000.0,83512,Automatique,Dabo
+Nissan,Juke,2015,,89000,Automatique,Dakar
+Toyota,Corolla,2020,6000000.0,48025,Automatique,Dabo
+Toyota,RAV4,2016,5000000.0,150000,Manuelle,Dagana
+Jeep,Renegade,2018,4000000.0,97000,Manuelle,Dakar
+Jeep,Renegade,2019,4000000.0,75600,Manuelle,Dahra
+Jeep,CJ,2021,12000000.0,57530,Automatique,Dabo
+Renault,Modus,2011,,100000,Manuelle,Dakar
+Mercedes‒Benz,GLC Coupe,2021,18000000.0,81000,Automatique,Dabo
+Mercedes‒Benz,S–Class,2024,25000000.0,72783,Automatique,Dabo
+Mercedes‒Benz,C–Class,2022,6000000.0,11771,Automatique,Dakar
+Chevrolet,Equinox,2020,,76000,Automatique,Dakar
+Toyota,Corolla Cross,2023,3100000.0,40000,Automatique,Dakar
+Hyundai,Stellar,2024,5000000.0,23000,Manuelle,Bignona
+Hyundai,Tucson,2023,6000000.0,42000,Manuelle,Dabo
+Hyundai,Tucson,2020,4800000.0,99000,Manuelle,Dabo
+BMW,X2,2023,8000000.0,39900,Automatique,Dakar
+BMW,2-Series,2022,10000000.0,28634,Automatique,Dabo
+BMW,X4,2017,12000000.0,99000,Automatique,Dakar
+BMW,X5,2019,19000000.0,99000,Automatique,Dabo
+BMW,X7,2023,18000000.0,60000,Automatique,Dahra
+BMW,ix3,2021,13000000.0,85000,Automatique,Dabo
+BMW,ix,2024,15000000.0,27750,Automatique,Behind berlin
+BMW,ix,2024,20000000.0,6200,Automatique,Dakar
+Hyundai,Tucson,2017,6000000.0,65000,Automatique,Bignona
+Toyota,Avensis,2005,4000000.0,97645,Manuelle,Behind berlin
+Toyota,Land Cruiser Prado,2025,17000000.0,32000,Automatique,Bambey
+Lexus,RX 350,2020,10000000.0,78000,Automatique,Ain sebaa
+Mercedes‒Benz,GLK–Class,2015,7000000.0,87000,Automatique,Bakel
+BMW,ix,2024,15000000.0,45000,Automatique,Dagana
+Ford,Ranger,2016,6000000.0,100000,Manuelle,Dagana
+Toyota,Prius,2015,3375000.0,56000,Automatique,Dakar
+Kia,Sportage,2022,6000000.0,90000,Automatique,Dakar
+Mercedes-Benz,C-Classe,2020,6000000.0,100000,Automatique,Dakar
+Mercedes-Benz,C250 coupe,2017,,92000,Automatique,Dakar
+BMW,X4,2025,47000000.0,30000,Automatique,Dakar
+Nissan,Qashqai,2023,6000000.0,55000,Automatique,Dakar
+Nissan,Qashqai,2019,4800000.0,50190,Manuelle,Dabo
+Toyota,Rav 4,2020,6000000.0,80693,Automatique,Dabo
+BMW,321,2023,5000000.0,55347,Automatique,Dakar
+Kia,Sportage,2022,5000000.0,84350,Manuelle,Dabo
+Ford,Ranger,2018,18000000.0,99000,Automatique,Dabo
+Mazda,CX-5,2025,,8190,Automatique,Dakar
+Dacia,Logan,2015,,8890,Manuelle,Dakar
+Ford,Ranger,2018,10000000.0,107000,Manuelle,Dabo
+Ford,Ranger,2021,13000000.0,44300,Automatique,Dakar
+Mitsubishi,Eclipse Cross,2022,6000000.0,58000,Automatique,Dabo
+Mercedes‒Benz,E–Class,2020,15000000.0,64000,Automatique,Dakar
+Mercedes‒Benz,GLE,2020,18000000.0,61500,Automatique,Dabo
+Nissan,Pathfinder,2014,6300000.0,120000,Automatique,Dakar
+Peugeot,307,2008,3200000.0,120000,Manuelle,Dakar
+Kia,Sportage,2022,6000000.0,84350,Manuelle,Dabo
+Kia,Sportage,2021,5000000.0,88246,Manuelle,Dabo
+Hyundai,Tucson,2020,7000000.0,99000,Manuelle,Dabo
+Ford,Puma,2024,7000000.0,31000,Manuelle,Dabo
+Ford,Explorer,2023,12000000.0,38000,Automatique,Bignona
+Ford,Explorer,2021,15000000.0,35000,Automatique,Dagana
+Mercedes‒Benz,C–Class,2024,15000000.0,32000,Automatique,Dabo
+SsangYong,Tivoli,2017,6500000.0,120000,Automatique,Dakar
+Mitsubishi,Colt,2025,6000000.0,18608,Manuelle,Bignona
+Mitsubishi,Eclipse Cross,2021,6000000.0,61777,Automatique,Dakar
+BMW,ix,2024,10000000.0,27750,Automatique,Dakar
+Citroen,C5 Aircross,2021,6000000.0,70648,Manuelle,Dakar
+BMW,X1,2022,6000000.0,66989,Automatique,Dabo
+Hyundai,Kona,2018,6000000.0,74000,Automatique,Dabo
+Hyundai,Tucson,2022,7000000.0,57261,Manuelle,Dabo
+Ford,Focus,2023,5000000.0,75000,Manuelle,Dabo
+Renault,Clio,2021,5000000.0,28612,Manuelle,Dabo
+Renault,Clio,2020,5000000.0,53001,Manuelle,Dabo
+BMW,X1,2023,12000000.0,39500,Automatique,Dakar
+Nissan,Juke,2017,5000000.0,78407,Automatique,Dabo
+Kia,Sportage,2021,5000000.0,88246,Manuelle,Dakar
+Hyundai,Tucson,2022,6000000.0,70930,Manuelle,Dabo
+Toyota,Tundra,2022,6741000.0,33000,Automatique,Dakar
+Citroen,C3 Aircross,2019,4000000.0,82156,Automatique,Dakar
+Toyota,RAV4,2020,7000000.0,80693,Automatique,Dakar
+Toyota,C-HR,2020,8000000.0,79530,Automatique,Dabo
+Mercedes‒Benz,AMG GLE Coupe,2017,18000000.0,90000,Automatique,Dabo
+Toyota,Camry,2014,,130000,Automatique,Dakar
+Suzuki,Swift,2021,,18023,Automatique,Dakar
+Citroen,C5 Aircross,2020,6000000.0,62928,Manuelle,Dabo
+Mercedes‒Benz,GLA-klasse,2018,12000000.0,65476,Automatique,Dabo
+Ford,Fiesta,2019,5000000.0,50323,Manuelle,Dabo
+Peugeot,2008,2020,5000000.0,41479,Manuelle,Dabo
+Toyota,Verso,2011,,13000,Manuelle,Dakar
+Honda,CR–V,2024,15000000.0,12600,Automatique,Dakar
+Hyundai,Elantra,2016,,123000,Automatique,Dakar
+Ford,Ranger,2017,10000000.0,21475,Manuelle,Dabo
+Mercedes‒Benz,GLE,2020,20000000.0,74000,Automatique,Dakar
+BMW,X4,2021,12000000.0,52000,Automatique,Dabo
+Peugeot,3008,2022,8000000.0,43850,Automatique,Dakar
+Mazda,CX-5,2017,8000000.0,99201,Automatique,Dakar
+BMW,X2,2020,6800000.0,92000,Automatique,Bignona
+Land Rover,Range Rover Sport,2015,18000000.0,98000,Automatique,Dahra
+Ford,Mustang,2016,8000000.0,75000,Automatique,Dagana
+Citroen,C3 Aircross,2025,6000000.0,35000,Automatique,Dabo
+Mitsubishi,Eclipse Cross,2024,7000000.0,30450,Automatique,Dakar
+Hyundai,Tucson,2022,6000000.0,56988,Manuelle,Dabo
+Peugeot,3008,2023,6800000.0,56000,Automatique,Damniadio
+BYD,Seal,2025,,40000,Automatique,Dakar
+Peugeot,2008,2024,6000000.0,21500,Automatique,Dabo
+Peugeot,2008,2020,5000000.0,88282,Manuelle,Dabo
+Nissan,Qashqai,2018,7000000.0,98000,Automatique,Dabo
+Nissan,Qashqai,2019,6000000.0,50190,Manuelle,Dabo
+Nissan,Qashqai,2024,6000000.0,70000,Manuelle,Dabo
+Nissan,Rogue,2011,2500000.0,100000,Automatique,Dakar
+Hyundai,Elantra,2014,3200000.0,99586,Automatique,Dakar
+Mercedes‒Benz,GLA-klasse,2018,9500000.0,100000,Automatique,Dakar
+Ford,Explorer,2014,4950000.0,100000,Automatique,Behind berlin
+Renault,Duster,2019,3800000.0,80000,Automatique,Dakar
+Ford,Escape,2015,2999999.0,77000,Automatique,Dakar
+SsangYong,Korando,2012,8800000.0,99586,Automatique,Dakar
+Suzuki,Vitara,2022,9800000.0,17000,Automatique,Dakar
+Renault,Clio,2015,4200000.0,220000,Automatique,Dakar
+Hyundai,Elantra,2017,4800000.0,86589,Automatique,Dakar
+Mazda,CX-5,2016,7200000.0,89589,Automatique,Dakar
+Hyundai,Santa Fe,2015,6500000.0,99586,Automatique,Dakar
+Hyundai,Tucson,2017,8500000.0,110777,Automatique,Dakar
+Mazda,CX-5,2018,7300000.0,86589,Automatique,Dakar
+Ford,Escape,2021,3800000.0,89589,Automatique,Dakar
+Mitsubishi,Outlander,2019,8300000.0,100000,Automatique,Dakar
+Peugeot,308,2019,3000000.0,99586,Automatique,Dakar
+Peugeot,3008,2019,10500000.0,123000,Automatique,Dakar
+Kia,Forte,2008,3300000.0,86589,Automatique,Dakar
+Ford,Focus,2010,2200000.0,77000,Automatique,Dakar
+Ford,Explorer,2011,4500000.0,99586,Automatique,Dakar
+Hyundai,Elantra,2020,5200000.0,100000,Automatique,Dakar
+Mitsubishi,Outlander,2020,7900000.0,89589,Automatique,Dakar
+Jeep,Cherokee,2014,5300000.0,29000,Automatique,Dakar
+Citroen,Berlingo,2018,4800000.0,100000,Manuelle,Dakar
+Hyundai,Avante,2021,6000000.0,89589,Automatique,Dakar
+Ford,EcoSport,2018,6700000.0,80000,Automatique,Dakar
+Mercedes‒Benz,AMG GLE,2023,30000000.0,62500,Automatique,Dakar
+Mercedes‒Benz,GLE,2022,20000000.0,75000,Automatique,Dakar
+Mercedes‒Benz,AMG GLE Coupe,2017,15000000.0,145688,Automatique,Dakar
+Hyundai,Tucson,2020,7000000.0,58000,Manuelle,Dakar
+Hyundai,Santa Fe,2019,6000000.0,164123,Automatique,Dabo
+BMW,X4,2019,10000000.0,81000,Automatique,Dabo
+BMW,X4,2019,8000000.0,81000,Automatique,Dakar
+Mercedes‒Benz,G-klasse AMG,2022,12000000.0,79000,Automatique,Dakar
+Hyundai,Tucson,2024,7000000.0,19000,Manuelle,Dakar
+Jeep,Patriot,2012,,130000,Automatique,Rufisque
+Nissan,Qashqai,2018,,113000,Automatique,Dakar
+Toyota,C-HR,2021,7000000.0,61300,Automatique,Dakar
+Hyundai,Tucson,2022,8000000.0,52498,Automatique,Dakar
+Hyundai,Tucson,2022,7000000.0,56836,Manuelle,Dabo
+Peugeot,308 GTi,2016,,100000,Automatique,Dakar
+Kia,Sportage,2017,9800000.0,102000,Automatique,Dakar
+Jeep,Cherokee,2017,,65000,Automatique,Dakar
+Mercedes‒Benz,CLA-klasse,2020,8000000.0,86000,Manuelle,Dakar
+Hyundai,Tucson,2023,7000000.0,45800,Automatique,Dakar
+Jeep,Renegade,2020,6000000.0,74000,Manuelle,Dabo
+Jeep,Renegade,2019,5000000.0,75600,Manuelle,Dakar
+BMW,X3,2020,12000000.0,62600,Automatique,Dabo
+Ford,Fusion,2014,,130000,Automatique,Dakar
+BMW,X2,2019,,89000,Automatique,Dakar
+Mercedes‒Benz,Viano,2009,,165000,Manuelle,Mbour
+BMW,X5 M,2017,,179000,Automatique,Dakar
+BMW,3–Series,2016,,0,Automatique,Dakar
+Hyundai,Elantra,2015,3300000.0,120000,Automatique,Dakar
+Jaguar,E-Pace,2023,9000000.0,21000,Automatique,Dakar
+Jaguar,F-Pace,2022,10000000.0,68369,Automatique,Dabo
+BYD,Atto3,2022,,61000,Automatique,Dakar
+Ford,Ranger,2023,13000000.0,30562,Manuelle,Dabo
+Hyundai,Tucson,2017,,120000,Automatique,Dakar
+Renault,Captur,2018,,82113,Automatique,Dakar
+BMW,X3,2017,,120000,Automatique,Dakar
+BMW,X5,2017,,14000,Automatique,Dakar
+Hyundai,Santa Fe,2017,,130000,Automatique,Dakar
+BMW,X5,2020,,75000,Automatique,Dakar
+Kia,Sportage,2018,,97000,Automatique,Dakar
+Ford,Edge,2016,,120000,Automatique,Dakar
+Hyundai,Tucson,2017,,75000,Automatique,Dakar
+Jaguar,F-Pace,2017,,71400,Automatique,Dakar
+Ford,Ranger,2019,9000000.0,42000,Manuelle,Dakar
+Kia,Sportage,2021,6000000.0,88246,Manuelle,Dakar
+Ford,Edge,2018,,77594,Automatique,Dakar
+Hyundai,Santa Fe,2018,9500000.0,0,Automatique,Dakar
+Citroen,C3 Picasso,2016,,325000,Manuelle,Dakar
+Hyundai,Elantra,2017,,123000,Automatique,Dakar
+Toyota,Rav 4,2020,7000000.0,80693,Automatique,Dakar
+Nissan,Navara,2017,8000000.0,120000,Automatique,Dakar
+Ford,Kuga,2018,6000000.0,55000,Manuelle,Dabo
+Mitsubishi,L200,2021,12000000.0,25000,Manuelle,Dabo
+Mitsubishi,L200,2022,9000000.0,59000,Manuelle,Dabo
+Datsun,240Z,1990,58207.0,0,Manuelle,Kaédi
+Rolls-Royce,Silver Cloud,1990,58207.0,130000,Manuelle,Marsassoum
+Triumph,TR4,1990,,0,Manuelle,Import - Dubai
+Jaguar,S–Type,1990,58207.0,0,Manuelle,Dabo
+Alfaromeo,Giulietta,1990,58207.0,0,Manuelle,Bakel
+Honda,HR–V,2018,5000000.0,75302,Manuelle,Dabo
+Mercedes‒Benz,C–Class,2021,8000000.0,80173,Automatique,Dakar
+Hyundai,Tucson,2021,7500000.0,63537,Manuelle,Dagana
+Citroen,C5 Aircross,2024,6000000.0,35700,Manuelle,Dagana
+Kia,Sportage,2025,7000000.0,12500,Automatique,Dabo
+Citroen,C4 Cactus,2016,,145000,Automatique,Dakar
+Citroen,C4 cactus,2016,,145000,Automatique,Dakar
+Volkswagen,Type 3,2024,,59000,Automatique,Dakar
+Ford,Edge,2017,,111821,Automatique,Dakar
+Kia,Sportage,2023,7000000.0,26000,Manuelle,Dabo
+Kia,Sportage,2024,9000000.0,15000,Automatique,Dagana
+Mercedes‒Benz,GLC Coupe,2021,15000000.0,90000,Automatique,Dagana
+BYD,Destroyer,2024,,51000,Automatique,Dakar
+Chevrolet,Equinox,2017,,145326,Automatique,Dakar
+Kia,Sportage,2016,6000000.0,48921,Manuelle,Dabo
+BMW,X1,2019,6800000.0,36000,Automatique,Dagana
+Toyota,Yaris,2023,6000000.0,66953,Automatique,Dabo
+Hyundai,Tucson,2022,8000000.0,50997,Automatique,Dabo
+Hyundai,Santa Fe,2018,,130000,Automatique,Dakar
+Lexus,NX,2020,,78000,Automatique,Dakar
+BYD,Qin l,2024,,56000,Automatique,Dakar
+BYD,Dolphin,2024,,35000,Automatique,Dakar
+SEAT,Ibiza,2018,,88000,Manuelle,Thiès
+Honda,Civic,2018,5000000.0,90000,Manuelle,Dabo
+Honda,Civic,2019,5000000.0,100000,Manuelle,Behind berlin
+Land Rover,Range Rover Velar,2019,17000000.0,74000,Automatique,Dakar
+Land Rover,Range Rover Sport,2019,15000000.0,100000,Automatique,Dabo
+Toyota,RAV4,2019,,800000,Automatique,Dakar
+Kia,Cee'd,2017,5000000.0,90000,Manuelle,Dakar
+BMW,X1,2019,6000000.0,34530,Automatique,Dahra
+BMW,X6,2016,12000000.0,140000,Automatique,Dabo
+Changan,Eado ev,2022,,40000,Automatique,Dakar
+Nissan,Juke,2023,6000000.0,24000,Automatique,Dabo
+Ford,Focus,2023,5800000.0,91500,Manuelle,Dagana
+Hyundai,Tucson,2021,7000000.0,47668,Automatique,Dabo
+Hyundai,Tucson,2016,6000000.0,68750,Automatique,Dabo
+Hyundai,Tucson,2023,7000000.0,42293,Manuelle,Dabo
+Toyota,Rav 4,2022,4620000.0,32000,Automatique,Dakar
+Mercedes-Benz,C-Classe,2019,13000000.0,80000,Automatique,Dakar
+Mitsubishi,Eclipse Cross,2019,6000000.0,64000,Automatique,Dakar
+Toyota,Land Cruiser Prado,2023,3186000.0,24000,Automatique,Dakar
+BMW,X1,2017,,113000,Automatique,Dakar
+Toyota,RAV4,2018,,110000,Automatique,Dakar
+Jeep,Cherokee,2018,6800000.0,80000,Automatique,Dakar
+BMW,X5,2018,15500000.0,80000,Automatique,Dakar
+Citroen,DS4,2017,5000000.0,75500,Manuelle,Bignona
+Kia,Rio,2017,4000000.0,90000,Manuelle,Dahra
+Kia,Stonic,2024,6500000.0,23800,Automatique,Dahra
+Mitsubishi,ASX,2025,6000000.0,25284,Manuelle,Dabo
+DongFeng,Nanobox,2025,,25000,Automatique,Dakar
+BMW,X4,2018,,100000,Automatique,Dakar
+Toyota,Land Cruiser,2022,2586000.0,48000,Automatique,Dakar
+Mercedes‒Benz,E–Class,1990,,160000,Automatique,Dakar
+BYD,Seal,2025,,25000,Automatique,Dakar
+Toyota,C-HR,2023,2876000.0,32000,Automatique,Dakar
+Ford,Mustang,2007,7000000.0,95000,Manuelle,Behind berlin
+BMW,X5,2020,,67000,Automatique,Dakar
+Ford,Fiesta,2022,6000000.0,42000,Manuelle,Bignona
+Ford,Fiesta,2019,5000000.0,97008,Manuelle,Bignona
+Hyundai,Sonata,2016,4700000.0,120350,Automatique,Dakar
+Mercedes‒Benz,C–Class,2021,8000000.0,68033,Automatique,Dahra
+Mercedes‒Benz,C–Class,2022,8000000.0,74500,Automatique,Dabo
+Hyundai,i20,2021,4000000.0,30000,Manuelle,Dabo
+Ford,Escape,2013,,115731,Automatique,Mbour
+Hyundai,Tucson,2016,,120000,Automatique,Dakar
+BYD,Atto3,2021,,77000,Automatique,Dakar
+BMW,X1,2019,6000000.0,34530,Automatique,Dabo
+Kia,Sportage,2017,,120000,Automatique,Dakar
+Ford,Fiesta,2014,1200000.0,190000,Automatique,Dakar
+Ford,Edge,2019,,110829,Automatique,Dakar
+Citroen,C4 cactus,2016,,180000,Manuelle,Dakar
+Mitsubishi,L200,2021,10000000.0,75150,Automatique,Bignona
+Kia,Sportage,2025,8000000.0,39900,Manuelle,Dabo
+Porsche,Panamera,2019,15000000.0,73000,Automatique,Dahra
+Hyundai,Santa Fe,2022,6000000.0,72161,Automatique,Dabo
+Renault,Clio,2021,5000000.0,102000,Manuelle,Bignona
+Nissan,Qashqai,2015,4000000.0,94686,Manuelle,Dabo
+Mercedes‒Benz,GLC,2025,16000000.0,6054,Automatique,Dakar
+Mercedes‒Benz,AMG GLE Coupe,2021,15000000.0,90000,Automatique,Dakar
+Kia,Sportage,2015,,130000,Automatique,Dakar
+Renault,6,2017,,80000,Automatique,Dakar
+Hyundai,Sonata,2015,,120000,Automatique,Dakar
+Mazda,CX-5,2018,,98000,Automatique,Dakar
+Kia,Rio,2015,4800000.0,67946,Manuelle,Behind berlin
+Ford,Mustang,2024,6000000.0,19000,Automatique,Dabo
+Toyota,Corolla Cross,2022,7000000.0,26000,Automatique,Bignona
+Audi,Q5,2018,,137000,Automatique,Dakar
+Toyota,RAV4,2022,7000000.0,75000,Automatique,Dabo
+Nissan,Pathfinder,2014,6500000.0,110000,Automatique,Dakar
+BMW,X3,2019,,89000,Automatique,Dakar
+Toyota,C-HR,2017,6950000.0,119000,Automatique,Dakar
+Ford,Escape,2016,,364400,Automatique,Dakar
+Mercedes‒Benz,C–Class,2024,9000000.0,72134,Automatique,Dabo
+Mercedes‒Benz,E–Class,2024,12000000.0,49000,Automatique,Dahra
+Hyundai,Santa Fe,2023,8000000.0,75000,Automatique,Behind berlin
+Mercedes-Benz,GLC 250D,2020,,87000,Automatique,Dakar
+Mercedes-Benz,C-Classe,2021,10000000.0,76289,Automatique,Dakar
+Hyundai,i20,2021,5000000.0,52567,Manuelle,Dahra
+Toyota,C-HR,2020,7000000.0,52700,Automatique,Dabo
+Toyota,Land Cruiser,2019,9000000.0,149138,Automatique,Dakar
+Mazda,Cx30,2021,,70000,Automatique,Dakar
+Kia,Sportage,2013,3850000.0,120000,Automatique,Dakar
+Land Rover,Range Rover Velar,2020,18000000.0,89000,Automatique,Bignona
+Audi,Q8,2024,,100000,Automatique,Dakar
+Land Rover,Range Rover Velar,2018,15000000.0,150000,Automatique,Dakar
+BMW,X3,2024,7000000.0,15300,Automatique,Dagana
+Hyundai,Kona,2019,5000000.0,71005,Manuelle,Dagana
+MINI,Cooper,2018,5000000.0,95000,Automatique,Dabo
+MINI,Countryman,2022,6800000.0,95211,Automatique,Dahra
+Mitsubishi,Outlander,2025,7000000.0,4750,Automatique,Dabo
+Hyundai,Santa Fe,2017,,110000,Automatique,Dakar
+Mitsubishi,Pajero,2016,,91000,Automatique,Dakar
+BMW,X1,2010,,140000,Manuelle,Dakar
+Mitsubishi,RVR,2015,,0,Automatique,Dakar
+Ford,Escape,2015,,90000,Automatique,Dakar
+Hyundai,Santa Fe,2016,6600000.0,102881,Automatique,Dakar
+Hyundai,i20,2023,5000000.0,20311,Manuelle,Dahra
+Hyundai,i20,2021,4000000.0,52567,Manuelle,Dabo
+Nissan,Qashqai,2020,7000000.0,96000,Automatique,Dakar
+Ford,Edge sel,2017,,117000,Automatique,Dakar
+Dacia,Sandero,2010,,198000,Manuelle,Thiès
+Hyundai,Tucson,2025,25000000.0,0,Automatique,Dakar
+Jeep,Grand Cherokee,2018,,0,Automatique,Dakar
+Hyundai,Santa Fe,2019,15000000.0,90000,Automatique,Dakar
+Hyundai,Santa Fe,2017,10500000.0,90000,Automatique,Dakar
+Citroen,C3,2015,,120000,Manuelle,Dakar
+Nissan,Qashqai,2022,5800000.0,91000,Manuelle,Dakar
+Audi,Q2,2018,5000000.0,46594,Automatique,Dahra
+Hyundai,Tucson,2016,5000000.0,68750,Automatique,Dabo
+Toyota,RAV4,2023,8000000.0,39000,Automatique,Dahra
+Nissan,Qashqai,2020,9500000.0,190481,Automatique,Dakar
+Kia,Morning,2019,4800000.0,80934,Automatique,Dakar
+Citroen,C5,2021,5000000.0,111500,Manuelle,Dakar
+Citroen,C4,2022,5000000.0,185000,Automatique,Dabo
+Hyundai,Tucson,2017,,0,Automatique,Dakar
+Nissan,Rogue,2016,,138000,Automatique,Rufisque
+Ford,Ranger,2016,,100000,Manuelle,Dakar
+Ford,Focus,2023,7000000.0,11000,Manuelle,Dabo
+Ford,Puma,2023,6500000.0,65986,Manuelle,Dakar
+Ford,Ranger,2023,10000000.0,36000,Automatique,Dabo
+Peugeot,207,2008,,200000,Manuelle,Dakar
+Toyota,Urban Cruiser,2023,11500000.0,50425,Automatique,Dakar
+Ford,Mustang,2016,6000000.0,41500,Manuelle,Dakar
+BMW,X5,2020,7000000.0,146000,Automatique,Dakar
+Ford,Fusion,2015,3500000.0,5620,Manuelle,Dakar
+Mazda,3,2015,4000000.0,4762,Automatique,Dakar
+Peugeot,2008,2016,4900000.0,164986,Manuelle,Dakar
+Honda,CR–V,2017,,9800,Manuelle,Dakar
+Jeep,Wrangler,2023,33000000.0,2400,Manuelle,Dakar
+Ford,Puma,2020,5000000.0,134016,Manuelle,Dakar
+Kia,Sportage,2022,5000000.0,79200,Manuelle,Bignona
+Kia,Sportage,2025,5500000.0,39900,Manuelle,Bignona
+Hyundai,Kona,2019,5000000.0,81600,Manuelle,Dabo
+Jeep,Wrangler,2022,5000000.0,23658,Automatique,Dakar
+Jeep,Renegade,2021,5000000.0,14544,Manuelle,Dagana
+Citroen,C4,2022,4800000.0,185000,Automatique,Dabo
+Mazda,MX-3,2021,5800000.0,35000,Automatique,Bignona
+Nissan,Qashqai,2017,4800000.0,148000,Manuelle,Behind berlin
+Hyundai,Tucson,2016,7900000.0,80000,Automatique,Dakar
+Kia,Sportage,2024,17000000.0,0,Automatique,M'Bour
+Jeep,Cherokee,2014,,136087,Automatique,Dakar
+Renault,6,2016,,92000,Automatique,Dakar
+Peugeot,2008 allure,2017,5700000.0,115000,Manuelle,Dakar
+Peugeot,308,2017,6500000.0,120000,Manuelle,Dakar
+Renault,Clio,2022,5000000.0,42000,Manuelle,Dakar
+Peugeot,3008,2017,5000000.0,191672,Automatique,Bakel
+Lexus,UX,2021,6000000.0,123831,Automatique,Bignona
+Citroen,C3 Aircross,2020,7880000.0,79000,Manuelle,Dakar
+Peugeot,3008,2020,9800000.0,106895,Automatique,Saint–Louis
+Peugeot,308,2016,3550000.0,106895,Automatique,Dakar
+Audi,A5,2019,9500000.0,106895,Automatique,Bignona
+Mazda,3,2009,,229610,Automatique,Dakar
+Hyundai,Tucson,2017,8800000.0,98000,Automatique,Dakar
+Ford,Focus,2016,3300000.0,150000,Automatique,Dakar
+Mazda,CX-5,2018,11500000.0,95000,Automatique,Dakar
+Renault,Captur,2016,5500000.0,140000,Automatique,Dakar
+Peugeot,208 GTi,2017,4800000.0,110000,Manuelle,Dakar
+Peugeot,3008,2018,8800000.0,95000,Automatique,Dakar
+Nissan,Murano,2018,9500000.0,10000,Automatique,Dakar
+Peugeot,308,2016,4900000.0,11000,Manuelle,Dakar
+Kia,Sportage,2023,,0,Automatique,Dakar
+Jeep,Wrangler,2021,,71000,Automatique,Dakar
+Citroen,C5,2020,,0,Automatique,Dakar
+Ford,Focus,2013,,161275,Automatique,Dakar
+Hyundai,Grandeur,2020,,0,Automatique,Dakar
+Peugeot,308,2017,,0,Automatique,Dakar
+Kia,Sportage,2016,,110000,Automatique,Dakar
+Citroen,C4,2014,,120000,Manuelle,Dakar
+Hyundai,Tucson,2015,,120000,Automatique,Dakar
+Hyundai,Tucson,2017,5800000.0,176811,Manuelle,Dagana
+Hyundai,i10,2023,5000000.0,36556,Manuelle,Dabo
+BMW,X6 M,2017,10000000.0,110000,Automatique,Dakar
+Land Rover,Range Rover Evoque,2016,6000000.0,191295,Automatique,Bignona
+Hyundai,Santa Fe,2023,7000000.0,75000,Automatique,Dahra
+Mercedes‒Benz,AMG GLC Coupe,2017,13000000.0,84913,Automatique,Dabo
+Hyundai,Tucson,2022,,60000,Automatique,Dakar
+Mazda,CX-5,2020,,67111,Automatique,Thiès
+Toyota,Rav 4,2021,9190000.0,51000,Automatique,Dakar
+Kia,Sorento,2020,,84000,Automatique,Dakar
+Infiniti,QX30,2018,,68000,Automatique,Dakar
+Toyota,Auris,2012,3900000.0,190000,Manuelle,Dakar
+Toyota,Camry,2023,4100000.0,18000,Automatique,Dakar
+Hyundai,Tucson,2024,8000000.0,35014,Automatique,Dahra
+Toyota,Rav 4,2004,1500000.0,300000,Manuelle,Ziguinchor
+Roewe,I5,2020,2463500.0,55607,Automatique,Dakar
+Roewe,I5,2020,,55607,Automatique,Dakar
+BMW,X4,2016,11500000.0,87900,Automatique,Dakar
+Mercedes‒Benz,CLA-klasse AMG,2017,8000000.0,79500,Automatique,Dabo
+Mercedes‒Benz,GLC,2021,12000000.0,70000,Automatique,Dahra
+Mercedes,Gle 450 4matic,2020,,85000,Automatique,Dakar
+Jeep,Wrangler,2022,3734000.0,48000,Automatique,Dakar
+BMW,700,2014,,135000,Automatique,Dakar
+Kia,Sportage,2017,4500000.0,120000,Automatique,Bakel
+Toyota,Camry,2014,2855000.0,125000,Automatique,Dakar
+Jeep,Wrangler,2019,,18500,Automatique,Dakar
+Citroen,C4 cactus,2016,,146000,Automatique,Dakar
+Opel,Antara,2011,,198000,Manuelle,Dakar
+Ford,Ranger,2021,12000000.0,110000,Automatique,Dakar
+Toyota,RAV4,2024,,50000,Automatique,Dakar
+Mercedes‒Benz,GLE,2022,12000000.0,100000,Automatique,Dagana
+Mercedes‒Benz,GLE Coupe,2021,12000000.0,50277,Automatique,Dakar
+Ford,Ranger,2021,,230000,Manuelle,Dakar
+Jaguar,F-Pace,2017,6000000.0,190000,Manuelle,Damniadio
+Toyota,Corolla,2005,,186000,Manuelle,Dabo
+Hyundai,Tucson,2020,6000000.0,78000,Manuelle,Dakar
+Hyundai,Tucson,2019,6000000.0,54099,Manuelle,Dagana
+Ford,Explorer,2013,6000000.0,68000,Automatique,Dakar
+Chery,A113,2026,,6000,Automatique,Dakar
+Hyundai,Tucson,2022,18700000.0,85000,Automatique,Dakar
+Mitsubishi,L200,2020,10950000.0,166000,Manuelle,Dakar
+Ford,Escape,2014,2550000.0,109345,Automatique,Dakar
+Lexus,LX,2025,11500000.0,15000,Automatique,Medina
+Toyota,Corolla,2009,2300000.0,256000,Manuelle,Dakar
+Mercedes‒Benz,E–Class,2016,7000000.0,115000,Automatique,Dakar
+BMW,X4,2019,,45000,Automatique,Dakar
+Renault,Talisman,2017,,120000,Automatique,Dakar
+Kia,Sportage,2023,,27000,Automatique,Dakar
+Toyota,RAV4,2015,,140000,Automatique,Dakar
+Ford,Fusion,2014,,120000,Automatique,Dakar
+Hyundai,Tucson,2020,,75000,Automatique,Dakar
+Nissan,Qashqai,2017,,116000,Automatique,Dakar
+Kia,Sportage,2017,7000000.0,143213,Manuelle,Dabo
+Lexus,UX,2019,8000000.0,124000,Automatique,Bignona
+Toyota,Land Cruiser Prado,2017,12000000.0,149504,Automatique,Dakar
+BMW,X6 M,2023,10000000.0,49900,Automatique,Dagana
+Lexus,LX,2023,29000000.0,16000,Automatique,Bambey
+Land Rover,Range Rover Sport,2014,8000000.0,158000,Automatique,Dabo
+Mitsubishi,Eclipse Cross,2020,6000000.0,61068,Automatique,Dagana
+Kia,Sportage,2019,,0,Automatique,Dakar
+Citroen,C-elysée,2017,,173000,Manuelle,Dakar
+Peugeot,2008 bluehdi,2018,6000000.0,159000,Manuelle,Dahra
+Honda,Civic,2016,5000000.0,90642,Manuelle,Dabo
+Honda,HR–V,2025,,9100,Automatique,Dagana
+Jaguar,F-Pace,2016,,159500,Automatique,Dabo
+Ford,Escape,2013,,0,Automatique,M'Bour
+Ford,Fiesta,2013,2500000.0,72000,Manuelle,Dakar
+Hyundai,Elantra,2014,3800000.0,111000,Automatique,Dakar
+Renault,Samsung Qm3,2017,,105000,Automatique,Dakar
+BMW,X6,2021,10000000.0,50000,Automatique,Dahra
+Toyota,Land Cruiser Prado,2007,,197000,Manuelle,Dakar
+Kia,Soul,2021,,80000,Automatique,Dakar
+Hyundai,Santa Fe,2015,5000000.0,148000,Automatique,Dakar
+Hyundai,Elantra,2019,6500000.0,80000,Automatique,Dakar
+Honda,CR–V,2025,12000000.0,7900,Automatique,Dakar
+Citroen,C3 Aircross,2019,,70000,Manuelle,Dagana
+Toyota,Hilux,2019,,64446,Manuelle,Diofior
+FORD,MUSTANG,2010,,20000,Automatique,Mbour
+Audi,200,2020,45454554.0,55555,Manuelle,Dakar
+Hyundai,Tucson,2015,,89000,Automatique,Dakar
+Mercedes‒Benz,E–Class,2020,,174000,Automatique,Behind berlin
+Ford,Explorer,2013,6000000.0,68000,Automatique,Bignona
+Haval,H6,2021,,28000,Automatique,Dakar
+Jaguar,E-Pace,2019,,87218,Manuelle,Dabo
+Mitsubishi,Eclipse Cross,2023,8000000.0,69963,Automatique,Dabo
+Hyundai,Santa Fe,2021,8000000.0,49406,Automatique,Dahra
+Dacia,Sandero,2017,,215327,Manuelle,Dakar
+Citroen,C5,2010,1400000.0,78000,Manuelle,Thiès
+Toyota,RAV4,2022,,99000,Automatique,Dabo
+Kia,Sportage,2023,,26000,Manuelle,Dahra
+Peugeot,3008,2021,7000000.0,76697,Automatique,Dabo
+Hyundai,Tucson,2022,8000000.0,53200,Automatique,Dakar
+BMW,X4,2019,20000000.0,98000,Automatique,Dakar
+Mazda,CX-5,2018,11500000.0,98000,Automatique,Dakar
+Hyundai,Tucson,2015,5800000.0,105000,Automatique,Dakar
+Toyota,RAV4,2017,,251000,Manuelle,Dabo
+Renault,Duster,2023,8000000.0,22000,Manuelle,Dakar
+Hyundai,Tucson,2012,,145268,Automatique,Dakar
+Peugeot,2008,2014,,138000,Manuelle,Bignona
+Peugeot,5008,2019,,147500,Manuelle,Dakar
+Toyota,Prado,2019,23500000.0,99000,Automatique,Dakar
+Nissan,X–Trail,2015,,151700,Manuelle,Dabo
+Nissan,Navara,2017,,192000,Manuelle,Dakar
+Toyota,Land Cruiser,2025,,5046,Automatique,Dakar
+Kia,Sportage,2011,4800000.0,159000,Manuelle,Bignona
+Toyota,RAV4,2013,6000000.0,182522,Manuelle,Dakar
+Toyota,Corolla,2002,3000000.0,280000,Manuelle,Dabo
+Peugeot,3008,2018,7000000.0,154000,Automatique,Dabo
+Toyota,Auris,2015,,207467,Manuelle,Bignona
+Kia,Sportage,2011,5000000.0,159000,Manuelle,Bignona
+Peugeot,2008,2016,,98000,Manuelle,Dabo
+Peugeot,3008,2018,5500000.0,136000,Manuelle,Bignona
+Nissan,Qashqai,2016,6000000.0,90000,Manuelle,Dabo
+Nissan,Micra,2018,5000000.0,90000,Manuelle,Bakel
+Nissan,Juke,2020,,36449,Automatique,Dabo
+Dacia,Lodgy,2023,3300000.0,3276,Manuelle,Dakar
+Peugeot,208,2018,5000000.0,80000,Manuelle,Dakar
+Peugeot,3008,2008,2500000.0,2165,Manuelle,Dakar
+Hyundai,Kona,2018,8500000.0,14563,Manuelle,Dakar
+Peugeot,202,2012,2400000.0,2154,Manuelle,Dakar
+Renault,Megane,2011,2700000.0,2786,Manuelle,Dakar
+Hyundai,Kona,2018,8500000.0,2654,Manuelle,Dakar
+Ford,S-MAX,2008,5000000.0,360000,Manuelle,Dabo
+Peugeot,3008,2011,3900000.0,2178,Manuelle,Dakar
+Citroen,C-Elysee,2017,2500000.0,65000,Manuelle,Bignona
+Peugeot,308,2019,6800000.0,80000,Automatique,Dakar
+Hyundai,Tucson,2021,13500000.0,86589,Automatique,Dakar
+Mercedes‒Benz,GLA-klasse,2018,12000000.0,75858,Automatique,Dakar
+Ford,Edge,2016,4900000.0,82569,Automatique,Dakar
+BMW,X3,2022,24500000.0,96589,Manuelle,Dakar
+Datsun,GO,2023,17500000.0,41000,Automatique,Dakar
+BMW,X6,2016,17500000.0,82000,Automatique,Dakar
+Hyundai,Santa Fe,2019,13900000.0,100000,Automatique,Dakar
+Renault,Scénic III,2018,7700000.0,77000,Automatique,Dakar
+Kia,Sportage,2017,8900000.0,88589,Automatique,Dakar
+Mazda,CX-9,2018,8900000.0,68589,Automatique,Dakar
+Mazda,CX-5,2018,10700000.0,46000,Automatique,Dakar
+Kia,Sportage,2017,8300000.0,33586,Automatique,Dakar
+Hyundai,Tucson,2021,13500000.0,96589,Automatique,Dakar
+Kia,Sportage,2018,8800000.0,80000,Automatique,Dakar
+Renault,30,2020,12600000.0,80000,Automatique,Dakar
+Mazda,CX-9,2018,12000000.0,54000,Automatique,Dakar
+Hyundai,Sonata,2015,4200000.0,89586,Automatique,Dakar
+Kia,Sorento,2018,8000000.0,78000,Automatique,Dakar
+Renault,Duster,2020,9300000.0,99586,Automatique,Dakar
+Mazda,3,2018,6900000.0,114258,Automatique,Dakar
+Hyundai,Elantra,2018,6500000.0,152458,Automatique,Dakar
+Ford,Escape,2023,13500000.0,123258,Automatique,Dakar
+BMW,X4,2019,27500000.0,46000,Automatique,Dakar
+Mazda,CX-5,2016,6700000.0,23000,Automatique,Dakar
+Kia,Stonic,2020,9600000.0,89586,Automatique,Dakar
+Mazda,CX-5,2016,8800000.0,54000,Automatique,Dakar
+Mazda,CX-5,2020,13500000.0,96589,Automatique,Dakar
+Citroen,Berlingo,2016,4800000.0,100000,Manuelle,Dakar
+Mazda,CX-5,2020,13500000.0,89000,Automatique,Dakar
+Renault,Clio,2013,5000000.0,198000,Manuelle,Dabo
+Peugeot,3008,2018,,70370,Manuelle,Bakel
+Kia,Sorento,2007,7000000.0,230000,Manuelle,Kaffrine
+Honda,CR–V,2008,4500000.0,180000,Manuelle,Dabo
+Mercedes-Benz,CLS250,2011,9000000.0,46000,Automatique,Richard Toll
+Hyundai,Santa Fe,2007,4000000.0,314000,Manuelle,Bignona
+Kia,Rio,2019,4800000.0,39065,Manuelle,Dabo
+Ford,Kuga,2016,5000000.0,84911,Manuelle,Dabo
+Hyundai,Sonata,2017,6200000.0,0,Automatique,Dakar
+Ford,Ranger,2023,12000000.0,30562,Manuelle,Dakar
+Ford,Puma,2025,,4900,Manuelle,Dabo
+Volkswagen,Touran,2014,,220000,Manuelle,Dakar
+Ford,Focus,2012,,220000,Automatique,Dakar
+Renault,Clio,2017,,187200,Manuelle,Behind berlin
+Ford,EcoSport,2016,5000000.0,187000,Manuelle,Bambey
+Hyundai,Santa Fe,2017,,120000,Automatique,Dakar
+Citroen,C3 Aircross,2024,,18630,Manuelle,Dakar
+Peugeot,2008,2022,,5955,Automatique,Bignona
+Kia,Stonic,2026,,3532,Manuelle,Dabo
+Kia,Picanto,2006,2500000.0,203853,Manuelle,Dagana
+Kia,Cee'd,2013,3000000.0,190758,Manuelle,Bambey
+Kia,Cee'd,2013,3000000.0,158500,Manuelle,Bignona
+Hyundai,Coupe,2025,,6000,Automatique,Bignona
+Mercedes-Benz,GLC 250D,2017,8000000.0,117000,Automatique,Damniadio
+Range,Rover Range Rover,2024,22000000.0,60000,Automatique,Dahra
+Peugeot,2008 bluehdi,2018,4000000.0,120000,Automatique,Dagana
+Peugeot,2008,2022,5500000.0,65000,Automatique,Behind berlin
+Mazda,CX-9,2020,5000000.0,119000,Automatique,Marsassoum
+Toyota,Hilux,2021,,164000,Manuelle,Dakar
+Mazda,CX-9,2023,7000000.0,36000,Automatique,Dakar
+GMC,Sierra,2024,10000000.0,49000,Automatique,Podor
+GMC,Sierra,2024,8000000.0,48500,Automatique,Thiès
+Hyundai,EON,2025,,6000,Automatique,Dabo
+Ford,C-MAX,2018,5000000.0,98222,Manuelle,Bambey
+Mitsubishi,Eclipse Cross,2022,,74000,Automatique,Dakar
+Mitsubishi,Spacestar,2014,3000000.0,128781,Automatique,Behind berlin
+FORD,MUSTANG,2009,,130000,Automatique,Dakar
+Ford,Focus,2013,3500000.0,83927,Manuelle,Bignona
+Hyundai,Tucson,2019,5500000.0,54099,Manuelle,Behind berlin
+Kia,Sportage,2017,5000000.0,166167,Manuelle,Behind berlin
+Mazda,CX-5,2016,7800000.0,7634,Manuelle,Dakar
+Chevrolet,Astra,2014,3600000.0,5632,Manuelle,Dakar
+Toyota,RAV4,2021,,66000,Automatique,Dabo
+Mitsubishi,RVR,2013,4250000.0,12000,Manuelle,Dakar
+Renault,Clio,2014,3600000.0,5640,Manuelle,Dakar
+Peugeot,308,2018,7500000.0,86000,Automatique,Dagana
+Mazda,Cx3,2016,8700000.0,8500,Manuelle,Dahra
+Renault,Duster,2018,6800000.0,9500,Manuelle,Dakar
+Peugeot,208 GTi,2019,4500000.0,88000,Manuelle,Thiès
+Mitsubishi,L200,2022,,135000,Manuelle,Thiès
+Toyota,RAV4,2006,,321722,Manuelle,Dabo
+BMW,X4,2015,,158072,Automatique,Dakar
+Toyota,RAV4,2016,6000000.0,150000,Manuelle,Bignona
+Toyota,RAV4,2002,2200000.0,180000,Manuelle,Behind berlin
+Mercedes‒Benz,GLC,2021,,620000,Automatique,Dakar
+Ford,Escape,2014,2200000.0,140000,Manuelle,Dakar
+Toyota,RAV4,2000,2500000.0,270000,Manuelle,Bignona
+Hyundai,Tucson,2006,2500000.0,235000,Manuelle,Bambey
+Kia,Cee'd,2022,5000000.0,145000,Manuelle,Bambey
+Kia,K5,2019,,90000,Automatique,Dakar
+Renault,Duster,2019,,85000,Manuelle,Dakar
+Hyundai,Sonata,2012,,130000,Automatique,Thiès
+Toyota,Land Cruiser,2018,,120000,Automatique,Dakar
+Hyundai,Santa Fe,2007,,242200,Manuelle,Dabo
+Citroen,C3 Aircross,2017,6800000.0,145000,Manuelle,Dakar
+Land Rover,Discovery Sport,2016,,188594,Manuelle,Dakar
+Ford,Ranger,2024,,21000,Automatique,Dakar
+Kia,Sportage,2018,6000000.0,69000,Automatique,Dabo
+Toyota,Land Cruiser,2019,14000000.0,149138,Manuelle,Damniadio
+Ford,Fusion,2013,,200000,Automatique,Dakar
+Mercedes-Benz,E200,2018,,200000,Automatique,Dakar
+Toyota,Highlander,2021,,60000,Automatique,Dakar
+Kia,Sportage,2023,15000000.0,42000,Automatique,Dakar
+Nissan,Rogue,2016,,112000,Automatique,Dakar
+Hyundai,Tucson,2017,5500000.0,255132,Manuelle,Diourbel
+Mazda,CX-5,2016,6800000.0,100000,Automatique,Dakar
+Toyota,Hilux,2021,,160000,Manuelle,Dakar
+Toyota,Camry (Japan),2024,,21546,Automatique,Guinguinéo
+Lexus,GX,2023,,26364,Automatique,Dahra
+Toyota,RAV4,2018,8900000.0,0,Automatique,Dakar
+Toyota,Rav 4,2018,8900000.0,116000,Automatique,Dakar
+BMW,X5,2019,,0,Automatique,Dakar
+Mazda,CX-9,2018,,0,Manuelle,Dakar
+Jeep,Compass,2018,6800000.0,100000,Automatique,Dakar
+Ford,Escape,2011,,100000,Automatique,Dakar
+Range,Rover Evoque,2014,,100000,Automatique,Dakar
+Kia,Sportage,2017,,0,Automatique,Dakar
+Mazda,3,2017,,0,Automatique,Dakar
+Peugeot,2008,2017,,0,Automatique,Dakar
+Hyundai,Tucson,2018,10500000.0,0,Automatique,Dakar
+Hyundai,Tucson,2017,10300000.0,0,Automatique,Dakar
+Hyundai,Tucson,2017,,90000,Automatique,Dakar
+BMW,X3,2019,,80000,Automatique,Dakar
+Kia,Sportage,2018,6800000.0,100000,Automatique,Dakar
+Renault,Samsung QM6,2017,,80000,Automatique,Dakar
+Suzuki,Grand Vitara,2012,,0,Automatique,Dakar
+BMW,X4,2016,,0,Automatique,Dakar
+BMW,X3,2018,,0,Automatique,Dakar
+Peugeot,3008,2018,,0,Automatique,Dakar
+Hyundai,Tucson,2018,6900000.0,100000,Automatique,Dakar
+Hyundai,Tucson,2019,7500000.0,100000,Automatique,Dakar
+Mazda,CX-5,2019,14000000.0,0,Automatique,Dakar
+Toyota,Hilux,2018,23000000.0,0,Automatique,Dakar
+Toyota,Hilux,2019,27500000.0,90000,Automatique,Dakar
+Mercedes‒Benz,GLC Coupe,2018,16500000.0,0,Automatique,Dakar
+Mazda,CX-5,2016,6000000.0,100000,Automatique,Dakar
+Kia,Sportage,2018,,81273,Automatique,Rufisque
+FORD,MUSTANG,2016,,118000,Manuelle,Dakar
